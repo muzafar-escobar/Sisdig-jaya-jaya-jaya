@@ -1,0 +1,115 @@
+add wave sim:/tb_fpb_kpk_3bil_comprehensive/*
+vsim -gui work.tb_fpb_kpk_3bil_comprehensive
+# End time: 19:09:39 on Dec 15,2026, Elapsed time: 0:43:30
+# Errors: 0, Warnings: 10
+# ** Note: (vsim-220) 'C:/altera_lite/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# vsim -gui work.tb_fpb_kpk_3bil_comprehensive 
+# Start time: 19:09:39 on Dec 15,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt1
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.tb_fpb_kpk_3bil_comprehensive(sim)#1
+# Loading work.top3_datapath(structural)#1
+# Load canceled
+add wave sim:/tb_fpb_kpk_3bil_comprehensive/*
+run -all
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive/DUT/U_DP/U_LCM2/U_DP
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive/DUT/U_DP/U_LCM2/U_DP
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive/DUT/U_DP/U_LCM2/U_DP
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive/DUT/U_DP/U_LCM2/U_DP
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive/DUT/U_DP/U_LCM2/U_DP
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive/DUT/U_DP/U_LCM2/U_DP
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive/DUT/U_DP/U_GCD2/U_DP
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive/DUT/U_DP/U_GCD2/U_DP
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive/DUT/U_DP/U_GCD2/U_DP
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 10 ns  Iteration: 1  Instance: /tb_fpb_kpk_3bil_comprehensive/DUT/U_DP/U_LCM2/U_DP
+# ** Note: OK [01. Semua input nol] (0,0,0) -> FPB=0, KPK=0x000000000000 (0) [26 siklus]
+#    Time: 611 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [02. Dua nol dan satuan] (0,0,1) -> FPB=1, KPK=0x000000000000 (0) [26 siklus]
+#    Time: 1171 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [03. Dua nol dan maksimum 16-bit] (0,0,65535) -> FPB=65535, KPK=0x000000000000 (0) [26 siklus]
+#    Time: 1731 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [04. Hanya A nol] (0,48,72) -> FPB=24, KPK=0x000000000000 (0) [30 siklus]
+#    Time: 2371 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [05. Hanya B nol] (48,0,72) -> FPB=24, KPK=0x000000000000 (0) [30 siklus]
+#    Time: 3011 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [06. Hanya C nol] (48,72,0) -> FPB=24, KPK=0x000000000000 (0) [63 siklus]
+#    Time: 4311 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [07. Semua satuan] (1,1,1) -> FPB=1, KPK=0x000000000001 (1) [98 siklus]
+#    Time: 6311 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [08. Dua satuan dan maksimum] (1,1,65535) -> FPB=1, KPK=0x00000000FFFF (65535) [158 siklus]
+#    Time: 9511 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [09. A=1 sementara FPB(B,C)=120] (1,360,480) -> FPB=1, KPK=0x0000000005A0 (1440) [112 siklus]
+#    Time: 11791 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [10. C=1 sementara FPB(A,B)=120] (360,480,1) -> FPB=1, KPK=0x0000000005A0 (1440) [112 siklus]
+#    Time: 14071 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [11. Identik kecil (42)] (42,42,42) -> FPB=42, KPK=0x00000000002A (42) [98 siklus]
+#    Time: 16071 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [12. Identik pangkat dua (2^15)] (32768,32768,32768) -> FPB=32768, KPK=0x000000008000 (32768) [98 siklus]
+#    Time: 18071 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [13. Identik maksimum (2^16 - 1)] (65535,65535,65535) -> FPB=65535, KPK=0x00000000FFFF (65535) [98 siklus]
+#    Time: 20071 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [14. Pangkat dua kecil (2,4,8)] (2,4,8) -> FPB=2, KPK=0x000000000008 (8) [98 siklus]
+#    Time: 22071 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [15. Pangkat dua tinggi (2^15,2^14,2^13)] (32768,16384,8192) -> FPB=8192, KPK=0x000000008000 (32768) [98 siklus]
+#    Time: 24071 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [16. Kontras CTZ ekstrem (k=15 vs k=0)] (32768,1,2) -> FPB=1, KPK=0x000000008000 (32768) [98 siklus]
+#    Time: 26071 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [17. Kelipatan ganjil x pangkat dua] (49152,24576,12288) -> FPB=12288, KPK=0x00000000C000 (49152) [98 siklus]
+#    Time: 28071 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [18. Kelipatan naik A|B|C] (15,45,90) -> FPB=15, KPK=0x00000000005A (90) [102 siklus]
+#    Time: 30151 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [19. Kelipatan turun C|B|A] (90,45,15) -> FPB=15, KPK=0x00000000005A (90) [102 siklus]
+#    Time: 32231 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [20. Kelipatan desimal (17,170,1700)] (17,170,1700) -> FPB=17, KPK=0x0000000006A4 (1700) [106 siklus]
+#    Time: 34391 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [21. Tiga prima terkecil] (2,3,5) -> FPB=1, KPK=0x00000000001E (30) [106 siklus]
+#    Time: 36551 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [22. Tiga prima menengah] (97,101,103) -> FPB=1, KPK=0x0000000F65C3 (1009091) [128 siklus]
+#    Time: 39151 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [23. Tiga bilangan terbesar berurutan (48-bit)] (65535,65534,65533) -> FPB=1, KPK=0xFFFA000AFFFA [188 siklus]
+#    Time: 42951 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [24. Tiga bilangan prima 16-bit terbesar] (65521,65519,65497) -> FPB=1, KPK=0xFFB905DED927 [190 siklus]
+#    Time: 46791 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [25. Koprima global (6,10,15)] (6,10,15) -> FPB=1, KPK=0x00000000001E (30) [108 siklus]
+#    Time: 48991 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [26. Koprima global (15,21,35)] (15,21,35) -> FPB=1, KPK=0x000000000069 (105) [108 siklus]
+#    Time: 51191 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [27. Faktor persekutuan berpasangan besar] (3570,5610,6630) -> FPB=510, KPK=0x00000007CA2E (510510) [114 siklus]
+#    Time: 53511 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [28. Fibonacci (F13, F14, F15)] (233,377,610) -> FPB=1, KPK=0x000003319CA2 (53583010) [134 siklus]
+#    Time: 56231 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [29. Fibonacci maksimum 16-bit (F22,F23,F24)] (17711,28657,46368) -> FPB=1, KPK=0x15676426D2E0 [170 siklus]
+#    Time: 59671 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [30. Komposit tinggi 1] (55440,27720,41580) -> FPB=13860, KPK=0x0000000289B0 (166320) [102 siklus]
+#    Time: 61751 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [31. Komposit tinggi 2] (60480,50400,45360) -> FPB=5040, KPK=0x0000000DD7C0 (907200) [108 siklus]
+#    Time: 63951 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [32. Permutasi I   (2520,3960,4620)] (2520,3960,4620) -> FPB=60, KPK=0x000000006C48 (27720) [116 siklus]
+#    Time: 66311 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [33. Permutasi II  (4620,2520,3960)] (4620,2520,3960) -> FPB=60, KPK=0x000000006C48 (27720) [114 siklus]
+#    Time: 68631 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [34. Permutasi III (3960,4620,2520)] (3960,4620,2520) -> FPB=60, KPK=0x000000006C48 (27720) [114 siklus]
+#    Time: 70951 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [35. Faktor Fermat menurun (65535,255,17)] (65535,255,17) -> FPB=17, KPK=0x00000000FFFF (65535) [120 siklus]
+#    Time: 73391 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: OK [36. Faktor Fermat menaik  (17,255,65535)] (17,255,65535) -> FPB=17, KPK=0x00000000FFFF (65535) [120 siklus]
+#    Time: 75831 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: ======================================================================
+#    Time: 75851 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: PASS [tb_fpb_kpk_3bil_comprehensive]: 36 dari 36 kasus uji berhasil | Latensi min=26, rata-rata=103, maks=190 siklus.
+#    Time: 75851 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
+# ** Note: ======================================================================
+#    Time: 75851 ns  Iteration: 0  Instance: /tb_fpb_kpk_3bil_comprehensive
