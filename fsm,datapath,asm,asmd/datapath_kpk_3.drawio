@@ -1,0 +1,308 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="FbjA7_VRMlFW0_sIsofq">
+    <mxGraphModel dx="947" dy="568" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dp_lcm3_1" parent="1" style="text;html=1;align=center;verticalAlign=bottom;fontFamily=Garamond;fontSize=14;fontColor=#000000;fontStyle=1" value="&lt;span&gt;A_in&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="50" x="120" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_2" parent="1" style="text;html=1;align=center;verticalAlign=bottom;fontFamily=Garamond;fontSize=14;fontColor=#000000;fontStyle=1" value="&lt;span&gt;B_in&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="50" x="440" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_3" parent="1" style="text;html=1;align=center;verticalAlign=bottom;fontFamily=Garamond;fontSize=14;fontColor=#000000;fontStyle=1" value="&lt;span&gt;C_in&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="50" x="640" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#000000;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="Reg &lt;span&gt;A&lt;/span&gt; (&lt;span&gt;N&lt;/span&gt;-bit)" vertex="1">
+          <mxGeometry height="40" width="100" x="95" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#000000;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="Reg &lt;span&gt;B&lt;/span&gt; (&lt;span&gt;N&lt;/span&gt;-bit)" vertex="1">
+          <mxGeometry height="40" width="100" x="415" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#000000;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="Reg &lt;span&gt;C&lt;/span&gt; (&lt;span&gt;N&lt;/span&gt;-bit)" vertex="1">
+          <mxGeometry height="40" width="100" x="615" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#000000;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="Reg &lt;span&gt;L&lt;/span&gt;&lt;sub&gt;1&lt;/sub&gt; (2&lt;span&gt;N&lt;/span&gt;-bit)" vertex="1">
+          <mxGeometry height="40" width="100" x="235" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_8" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=14;flipV=1;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#000000;fontFamily=Garamond;fontSize=13;fontColor=#000000;verticalAlign=top;fontStyle=1" value="0&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1" vertex="1">
+          <mxGeometry height="40" width="100" x="175" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_9" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=14;flipV=1;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#000000;fontFamily=Garamond;fontSize=13;fontColor=#000000;verticalAlign=top;fontStyle=1" value="0&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1" vertex="1">
+          <mxGeometry height="40" width="100" x="505" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#000000;fontFamily=Garamond;fontSize=14;fontColor=#000000;fontStyle=1" value="&lt;span&gt;Inti FPB 2 Bilangan&lt;/span&gt; (&lt;span&gt;U_GCD2&lt;/span&gt;, lebar 2&lt;span&gt;N&lt;/span&gt;-bit)" vertex="1">
+          <mxGeometry height="75" width="400" x="190" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#000000;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="Reg &lt;span&gt;g&lt;/span&gt; (2&lt;span&gt;N&lt;/span&gt;-bit)" vertex="1">
+          <mxGeometry height="40" width="100" x="340" y="452" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#000000;fontFamily=Garamond;fontSize=14;fontColor=#000000;fontStyle=1" value="&lt;span&gt;Inti KPK 2 Bilangan&lt;/span&gt; (&lt;span&gt;U_LCM2&lt;/span&gt;, lebar 2&lt;span&gt;N&lt;/span&gt;-bit)" vertex="1">
+          <mxGeometry height="80" width="400" x="190" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#000000;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="Reg &lt;span&gt;kpk_out&lt;/span&gt; (3&lt;span&gt;N&lt;/span&gt;-bit)" vertex="1">
+          <mxGeometry height="42" width="120" x="330" y="705" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_14" parent="1" style="text;html=1;align=center;verticalAlign=top;fontFamily=Garamond;fontSize=14;fontColor=#000000;fontStyle=1" value="&lt;span&gt;kpk_out&lt;/span&gt; (3&lt;span&gt;N&lt;/span&gt;-bit)" vertex="1">
+          <mxGeometry height="24" width="120" x="330" y="782" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_15" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Garamond;fontSize=12;fontColor=#000000;fontStyle=1" value="0...0 &amp;amp; &lt;span&gt;A&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="60" x="150" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_16" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Garamond;fontSize=12;fontColor=#000000;fontStyle=1" value="0...0 &amp;amp; &lt;span&gt;B&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="60" x="470" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_17" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Garamond;fontSize=12;fontColor=#000000;fontStyle=1" value="0...0 &amp;amp; &lt;span&gt;C&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="60" x="670" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_18" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontFamily=Garamond;fontSize=12;fontColor=#000000;fontStyle=1" value="&lt;span&gt;lcm_z&lt;/span&gt;[2&lt;span&gt;N&lt;/span&gt;-1:0]" vertex="1">
+          <mxGeometry height="20" width="90" x="180" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_19" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Garamond;fontSize=12;fontColor=#000000;fontStyle=1" value="&lt;span&gt;lcm_z&lt;/span&gt;[3&lt;span&gt;N&lt;/span&gt;-1:0]" vertex="1">
+          <mxGeometry height="20" width="90" x="398" y="672" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_20" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="&lt;span&gt;La&lt;/span&gt;" vertex="1">
+          <mxGeometry height="22" width="30" x="30" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_21" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="&lt;span&gt;Lb&lt;/span&gt;" vertex="1">
+          <mxGeometry height="22" width="30" x="345" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_22" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="&lt;span&gt;Lc&lt;/span&gt;" vertex="1">
+          <mxGeometry height="22" width="30" x="545" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_23" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="&lt;span&gt;Ll&lt;/span&gt;&lt;sub&gt;1&lt;/sub&gt;" vertex="1">
+          <mxGeometry height="22" width="38" x="155" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_24" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="&lt;span&gt;xsel&lt;/span&gt;" vertex="1">
+          <mxGeometry height="22" width="38" x="95" y="249" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_25" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="&lt;span&gt;ysel&lt;/span&gt;" vertex="1">
+          <mxGeometry height="22" width="38" x="425" y="249" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_26" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="&lt;span&gt;op_x&lt;/span&gt;" vertex="1">
+          <mxGeometry height="22" width="42" x="232" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_27" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="&lt;span&gt;op_y&lt;/span&gt;" vertex="1">
+          <mxGeometry height="22" width="42" x="562" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_28" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="&lt;span&gt;gcd_start&lt;/span&gt;" vertex="1">
+          <mxGeometry height="22" width="62" x="55" y="361" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_29" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="&lt;span&gt;gcd_done&lt;/span&gt;" vertex="1">
+          <mxGeometry height="22" width="65" x="665" y="361" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_30" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="&lt;span&gt;Lg&lt;/span&gt;" vertex="1">
+          <mxGeometry height="22" width="32" x="265" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_31" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="&lt;span&gt;lcm_start&lt;/span&gt;" vertex="1">
+          <mxGeometry height="22" width="62" x="55" y="574" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_32" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="&lt;span&gt;lcm_done&lt;/span&gt;" vertex="1">
+          <mxGeometry height="22" width="65" x="665" y="574" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_33" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontFamily=Garamond;fontSize=13;fontColor=#000000;fontStyle=1" value="&lt;span&gt;Lout&lt;/span&gt;" vertex="1">
+          <mxGeometry height="22" width="38" x="250" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_lcm3_40" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="145" y="40" as="sourcePoint" />
+            <mxPoint x="145" y="68" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_41" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="63" y="88" as="sourcePoint" />
+            <mxPoint x="95" y="88" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_42" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="465" y="40" as="sourcePoint" />
+            <mxPoint x="465" y="68" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_43" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="378" y="88" as="sourcePoint" />
+            <mxPoint x="415" y="88" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_44" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="665" y="40" as="sourcePoint" />
+            <mxPoint x="665" y="68" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_45" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="578" y="88" as="sourcePoint" />
+            <mxPoint x="615" y="88" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_46" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="196" y="175" as="sourcePoint" />
+            <mxPoint x="235" y="175" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_47" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="145" y="218" />
+              <mxPoint x="200" y="218" />
+            </Array>
+            <mxPoint x="145" y="108" as="sourcePoint" />
+            <mxPoint x="200" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_48" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="285" y="218" />
+              <mxPoint x="250" y="218" />
+            </Array>
+            <mxPoint x="285" y="195" as="sourcePoint" />
+            <mxPoint x="250" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_49" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="136" y="260" as="sourcePoint" />
+            <mxPoint x="182" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_50" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="465" y="218" />
+              <mxPoint x="530" y="218" />
+            </Array>
+            <mxPoint x="465" y="108" as="sourcePoint" />
+            <mxPoint x="530" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_51" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="665" y="218" />
+              <mxPoint x="580" y="218" />
+            </Array>
+            <mxPoint x="665" y="108" as="sourcePoint" />
+            <mxPoint x="580" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_52" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="466" y="260" as="sourcePoint" />
+            <mxPoint x="512" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_53" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="225" y="280" as="sourcePoint" />
+            <mxPoint x="225" y="335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_54" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="145" y="308" />
+              <mxPoint x="145" y="520" />
+              <mxPoint x="225" y="520" />
+            </Array>
+            <mxPoint x="225" y="308" as="sourcePoint" />
+            <mxPoint x="225" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_55" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="555" y="280" as="sourcePoint" />
+            <mxPoint x="555" y="335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_56" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="635" y="308" />
+              <mxPoint x="635" y="520" />
+              <mxPoint x="555" y="520" />
+            </Array>
+            <mxPoint x="555" y="308" as="sourcePoint" />
+            <mxPoint x="555" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_57" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="372" as="sourcePoint" />
+            <mxPoint x="190" y="372" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_58" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="590" y="372" as="sourcePoint" />
+            <mxPoint x="660" y="372" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_59" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="410" as="sourcePoint" />
+            <mxPoint x="390" y="452" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_60" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="472" as="sourcePoint" />
+            <mxPoint x="340" y="472" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_61" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="492" as="sourcePoint" />
+            <mxPoint x="390" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_62" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="585" as="sourcePoint" />
+            <mxPoint x="190" y="585" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_63" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="590" y="585" as="sourcePoint" />
+            <mxPoint x="660" y="585" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_64" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="625" as="sourcePoint" />
+            <mxPoint x="390" y="705" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_65" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="665" />
+              <mxPoint x="20" y="135" />
+              <mxPoint x="285" y="135" />
+            </Array>
+            <mxPoint x="390" y="665" as="sourcePoint" />
+            <mxPoint x="285" y="155" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_66" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="292" y="726" as="sourcePoint" />
+            <mxPoint x="330" y="726" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp_lcm3_67" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=7;fontStyle=1;fontFamily=Garamond;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="747" as="sourcePoint" />
+            <mxPoint x="390" y="780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
