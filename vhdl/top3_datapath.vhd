@@ -34,10 +34,19 @@ entity top3_datapath is
 end entity top3_datapath;
 
 architecture structural of top3_datapath is
-    component mux2to1 is
-        generic (
-            WIDTH : positive := 16
+    component reg_en is
+        generic (WIDTH : positive := 16);
+        port (
+            clk   : in  std_logic;
+            reset : in  std_logic;
+            en    : in  std_logic;
+            d     : in  std_logic_vector(WIDTH-1 downto 0);
+            q     : out std_logic_vector(WIDTH-1 downto 0)
         );
+    end component;
+
+    component mux2to1 is
+        generic (WIDTH : positive := 16);
         port (
             sel : in  std_logic;
             d0  : in  std_logic_vector(WIDTH-1 downto 0);
@@ -47,9 +56,7 @@ architecture structural of top3_datapath is
     end component;
 
     component mux3to1 is
-        generic (
-            WIDTH : positive := 16
-        );
+        generic (WIDTH : positive := 16);
         port (
             sel : in  std_logic_vector(1 downto 0);
             d0  : in  std_logic_vector(WIDTH-1 downto 0);
@@ -60,9 +67,7 @@ architecture structural of top3_datapath is
     end component;
 
     component gcd2_top is
-        generic (
-            N : positive := 16
-        );
+        generic (N : positive := 16);
         port (
             clk   : in  std_logic;
             reset : in  std_logic;
@@ -75,9 +80,7 @@ architecture structural of top3_datapath is
     end component;
 
     component lcm2_top is
-        generic (
-            N : positive := 16
-        );
+        generic (N : positive := 16);
         port (
             clk     : in  std_logic;
             reset   : in  std_logic;
@@ -90,7 +93,9 @@ architecture structural of top3_datapath is
         );
     end component;
 
-    -- Register Datapath Tingkat Atas
+    constant ZERO_N : std_logic_vector(N-1 downto 0) := (others => '0');
+
+    -- Keluaran Register Tingkat Atas
     signal reg_A, reg_B, reg_C : std_logic_vector(N-1 downto 0);
     signal reg_L1, reg_g       : std_logic_vector(2*N-1 downto 0);
     signal reg_fpb_out         : std_logic_vector(N-1 downto 0);
@@ -102,31 +107,52 @@ architecture structural of top3_datapath is
     signal gcd_z               : std_logic_vector(2*N-1 downto 0);
     signal lcm_z               : std_logic_vector(4*N-1 downto 0);
 begin
-    A_ext <= std_logic_vector(to_unsigned(0, N)) & reg_A;
-    B_ext <= std_logic_vector(to_unsigned(0, N)) & reg_B;
-    C_ext <= std_logic_vector(to_unsigned(0, N)) & reg_C;
+    -- Zero-Extension & Port Keluaran
+    A_ext   <= ZERO_N & reg_A;
+    B_ext   <= ZERO_N & reg_B;
+    C_ext   <= ZERO_N & reg_C;
+    fpb_out <= reg_fpb_out;
+    kpk_out <= reg_kpk_out;
 
-    -- Instansiasi Multiplexer Operand
+    -- 1. Instansiasi Register Input, Intermediate, & Output
+    U_REG_A : reg_en
+        generic map (WIDTH => N)
+        port map (clk => clk, reset => reset, en => La, d => A_in, q => reg_A);
+
+    U_REG_B : reg_en
+        generic map (WIDTH => N)
+        port map (clk => clk, reset => reset, en => Lb, d => B_in, q => reg_B);
+
+    U_REG_C : reg_en
+        generic map (WIDTH => N)
+        port map (clk => clk, reset => reset, en => Lc, d => C_in, q => reg_C);
+
+    U_REG_L1 : reg_en
+        generic map (WIDTH => 2*N)
+        port map (clk => clk, reset => reset, en => Ll1, d => lcm_z(2*N-1 downto 0), q => reg_L1);
+
+    U_REG_G : reg_en
+        generic map (WIDTH => 2*N)
+        port map (clk => clk, reset => reset, en => Lg, d => gcd_z, q => reg_g);
+
+    U_REG_FPB_OUT : reg_en
+        generic map (WIDTH => N)
+        port map (clk => clk, reset => reset, en => Lfpb, d => gcd_z(N-1 downto 0), q => reg_fpb_out);
+
+    U_REG_KPK_OUT : reg_en
+        generic map (WIDTH => 3*N)
+        port map (clk => clk, reset => reset, en => Lkpk, d => lcm_z(3*N-1 downto 0), q => reg_kpk_out);
+
+    -- 2. Instansiasi Multiplexer Operand
     U_MUX_OPX : mux3to1
         generic map (WIDTH => 2*N)
-        port map (
-            sel => xsel,
-            d0  => A_ext,
-            d1  => reg_g,
-            d2  => reg_L1,
-            y   => op_x
-        );
+        port map (sel => xsel, d0 => A_ext, d1 => reg_g, d2 => reg_L1, y => op_x);
 
     U_MUX_OPY : mux2to1
         generic map (WIDTH => 2*N)
-        port map (
-            sel => ysel,
-            d0  => B_ext,
-            d1  => C_ext,
-            y   => op_y
-        );
+        port map (sel => ysel, d0 => B_ext, d1 => C_ext, y => op_y);
 
-    -- Instansiasi Sub-Modul Inti 2N-bit
+    -- 3. Instansiasi Sub-FSMD Inti 2N-bit
     U_GCD2 : gcd2_top
         generic map (N => 2*N)
         port map (
@@ -151,31 +177,4 @@ begin
             kpk_out => lcm_z,
             done    => lcm_done
         );
-
-    fpb_out <= reg_fpb_out;
-    kpk_out <= reg_kpk_out;
-
-    -- Register Datapath Tingkat Atas
-    process(clk)
-    begin
-        if rising_edge(clk) then
-            if reset = '1' then
-                reg_A       <= (others => '0');
-                reg_B       <= (others => '0');
-                reg_C       <= (others => '0');
-                reg_L1      <= (others => '0');
-                reg_g       <= (others => '0');
-                reg_fpb_out <= (others => '0');
-                reg_kpk_out <= (others => '0');
-            else
-                if La = '1'   then reg_A       <= A_in;                  end if;
-                if Lb = '1'   then reg_B       <= B_in;                  end if;
-                if Lc = '1'   then reg_C       <= C_in;                  end if;
-                if Ll1 = '1'  then reg_L1      <= lcm_z(2*N-1 downto 0); end if;
-                if Lg = '1'   then reg_g       <= gcd_z;                 end if;
-                if Lfpb = '1' then reg_fpb_out <= gcd_z(N-1 downto 0);   end if;
-                if Lkpk = '1' then reg_kpk_out <= lcm_z(3*N-1 downto 0); end if;
-            end if;
-        end if;
-    end process;
 end architecture structural;
