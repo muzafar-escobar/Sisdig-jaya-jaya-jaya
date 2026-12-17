@@ -76,6 +76,8 @@ architecture rtl of uart_fpb_kpk_ctrl is
     signal dig_idx             : natural range 0 to 15 := 0;
     signal leading_zero        : std_logic := '1';
     signal ready_flag          : std_logic := '0';
+    signal cyc_cnt             : unsigned(15 downto 0) := (others => '0');
+    signal cyc_latched         : std_logic_vector(15 downto 0) := (others => '0');
     signal tx_hex_mode         : std_logic := '0';
 
     function nibble_to_ascii(nib : std_logic_vector(3 downto 0)) return std_logic_vector is
@@ -157,6 +159,8 @@ begin
                 leading_zero <= '1';
                 core_start   <= '0';
                 ready_flag   <= '0';
+                cyc_cnt      <= (others => '0');
+                cyc_latched  <= (others => '0');
                 tx_hex_mode  <= '0';
             else
                 tx_start <= '0';
@@ -241,6 +245,7 @@ begin
                                     if sw_manual = '1' then
                                         state <= ST_WAIT_BTN;
                                     else
+                                        cyc_cnt     <= (others => '0');
                                         tx_hex_mode <= sw_hex;
                                         core_start  <= '1';
                                         state       <= ST_RUN_CORE;
@@ -302,9 +307,9 @@ begin
                             end if;
 
                         -- Tekan KEY[1] saat idle (FIFO kosong) untuk hitung ulang data valid terakhir
-                        elsif btn_trigger = '1' and has_digits = '0' and op_count = 0 and
-                              parse_err = '0' and line_active = '0' then
+                        elsif btn_trigger = '1' and has_digits = '0' and op_count = 0 and parse_err = '0' and line_active = '0' then
                             ready_flag  <= '0';
+                            cyc_cnt    <= (others => '0');
                             tx_hex_mode <= sw_hex;
                             core_start  <= '1';
                             state       <= ST_RUN_CORE;
@@ -315,6 +320,7 @@ begin
                     -- =========================================================
                     when ST_WAIT_BTN =>
                         if sw_manual = '0' or btn_trigger = '1' then
+                            cyc_cnt     <= (others => '0');
                             tx_hex_mode <= sw_hex;
                             core_start <= '1';
                             state      <= ST_RUN_CORE;
@@ -327,8 +333,11 @@ begin
                         if core_done = '1' then
                             fpb_latched <= core_fpb;
                             kpk_latched <= core_kpk;
+                            cyc_latched <= std_logic_vector(cyc_cnt);
                             core_start  <= '0';
                             state       <= ST_WAIT_CORE_LOW;
+                        else
+                            cyc_cnt <= cyc_cnt + 1;
                         end if;
 
                     when ST_WAIT_CORE_LOW =>
@@ -453,12 +462,13 @@ begin
                                 state   <= ST_TX_LAUNCH;
 
                             -- Cetak nilai KPK (Hex 12-digit atau Desimal 15-digit)
+                            -- Cetak nilai KPK (Hex 12-digit atau Desimal 15-digit)
                             when 15 =>
                                 if tx_hex_mode = '1' then
                                     cur_nib := kpk_latched(dig_idx*4 + 3 downto dig_idx*4);
                                     tx_data <= nibble_to_ascii(cur_nib);
                                     if dig_idx = 0 then
-                                        tx_step <= 16;
+                                        tx_step <= 23;
                                     else
                                         dig_idx <= dig_idx - 1;
                                     end if;
@@ -471,7 +481,7 @@ begin
                                         leading_zero <= '0';
                                         tx_data      <= nibble_to_ascii(cur_nib);
                                         if dig_idx = 0 then
-                                            tx_step <= 16;
+                                            tx_step <= 23;
                                         else
                                             dig_idx <= dig_idx - 1;
                                         end if;
@@ -503,6 +513,49 @@ begin
                                 tx_data <= x"52"; -- 'R'
                                 tx_step <= 16;
                                 state   <= ST_TX_LAUNCH;
+                            -- Cetak ", CYC=0xXXXX" sebelum CR/LF
+                            when 23 =>
+                                tx_data <= x"2C"; -- ','
+                                tx_step <= 24;
+                                state   <= ST_TX_LAUNCH;
+                            when 24 =>
+                                tx_data <= x"20"; -- ' '
+                                tx_step <= 25;
+                                state   <= ST_TX_LAUNCH;
+                            when 25 =>
+                                tx_data <= x"43"; -- 'C'
+                                tx_step <= 26;
+                                state   <= ST_TX_LAUNCH;
+                            when 26 =>
+                                tx_data <= x"59"; -- 'Y'
+                                tx_step <= 27;
+                                state   <= ST_TX_LAUNCH;
+                            when 27 =>
+                                tx_data <= x"43"; -- 'C'
+                                tx_step <= 28;
+                                state   <= ST_TX_LAUNCH;
+                            when 28 =>
+                                tx_data <= x"3D"; -- '='
+                                tx_step <= 29;
+                                state   <= ST_TX_LAUNCH;
+                            when 29 =>
+                                tx_data <= x"30"; -- '0'
+                                tx_step <= 30;
+                                state   <= ST_TX_LAUNCH;
+                            when 30 =>
+                                tx_data <= x"78"; -- 'x'
+                                dig_idx <= 3;
+                                tx_step <= 31;
+                                state   <= ST_TX_LAUNCH;
+                            when 31 =>
+                                cur_nib := cyc_latched(dig_idx*4 + 3 downto dig_idx*4);
+                                tx_data <= nibble_to_ascii(cur_nib);
+                                if dig_idx = 0 then
+                                    tx_step <= 16; -- Lanjut ke CR/LF
+                                else
+                                    dig_idx <= dig_idx - 1;
+                                end if;
+                                state <= ST_TX_LAUNCH;
                             when others =>
                                 state <= ST_IDLE_RX;
                         end case;
