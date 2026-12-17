@@ -68,9 +68,11 @@ begin
                         end if;
 
                     when FINISH =>
-                        done <= '1';
                         if start = '0' then
+                            done  <= '0';
                             state <= IDLE;
+                        else
+                            done  <= '1';
                         end if;
                 end case;
             end if;
