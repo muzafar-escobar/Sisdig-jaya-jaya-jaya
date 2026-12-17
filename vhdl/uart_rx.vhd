@@ -18,7 +18,7 @@ end entity uart_rx;
 
 architecture rtl of uart_rx is
     constant CLKS_PER_BIT : positive := CLK_FREQ / BAUD_RATE;
-    type state_type is (RX_IDLE, RX_START, RX_DATA, RX_STOP, RX_WAIT_IDLE);
+    type state_type is (RX_IDLE, RX_START, RX_DATA_BITS, RX_STOP, RX_WAIT_IDLE);
     signal state    : state_type := RX_IDLE;
     signal rx_sync1 : std_logic := '1';
     signal rx_sync2 : std_logic := '1';
@@ -64,7 +64,7 @@ begin
                         if clk_cnt = (CLKS_PER_BIT / 2) - 1 then
                             if rx_sync2 = '0' then
                                 clk_cnt <= 0;
-                                state   <= RX_DATA;
+                                state   <= RX_DATA_BITS;
                             else
                                 state <= RX_IDLE;
                             end if;
@@ -72,7 +72,7 @@ begin
                             clk_cnt <= clk_cnt + 1;
                         end if;
 
-                    when RX_DATA =>
+                    when RX_DATA_BITS =>
                         if clk_cnt = CLKS_PER_BIT - 1 then
                             clk_cnt           <= 0;
                             rx_shift(bit_idx) <= rx_sync2;
